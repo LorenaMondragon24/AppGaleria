@@ -1,0 +1,7 @@
+{
+  "name": "MiAppGaleria",
+  "integrations": {
+    "capacitor": {}
+  },
+  "type": "angular"
+}
